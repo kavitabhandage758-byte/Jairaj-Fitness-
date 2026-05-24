@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jairaj Fitness Gym | Belagavi's Premium Fitness Destination</title>
+
+<!-- Google Fonts: Inter & Syne for headings -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;850;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+fontFamily: {
+sans: ['Inter', 'sans-serif'],
+syne: ['Syne', 'sans-serif'],
+},
+colors: {
+brand: {
+lime: '#a3e635', // lime-400
+limelight: '#bef264', // lime-300
+dark: '#0a0a0a', // neutral-950
+panel: '#171717', // neutral-900
+}
+},
+animation: {
+'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+'fadeIn': 'fadeIn 0.3s ease-out forwards',
+},
+keyframes: {
+fadeIn: {
+'0%': { opacity: '0', transform: 'scale(0.95)' },
+'100%': { opacity: '1', transform: 'scale(1)' },
+}
+}
+}
+}
+}
+</script>
+
+<!-- Lucide Icons CDN -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<style>
+/* Custom styling for sleek premium transitions & glassmorphism */
+::-webkit-scrollbar {
+width: 8px;
+}
+::-webkit-scrollbar-track {
+background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+background: #262626;
+border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+background: #a3e635;
+}
+.text-outline {
+-webkit-text-stroke: 1px rgba(255, 255, 255, 0.15);
+color: transparent;
+}
+.text-outline-lime {
+-webkit-text-stroke: 1.5px #a3e635;
+color: transparent;
+}
+.glass-panel {
+background: rgba(23, 23, 23, 0.4);
+backdrop-filter: blur(12px);
+-webkit-backdrop-filter: blur(12px);
+border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.glass-panel-heavy {
+background: rgba(10, 10, 10, 0.85);
+backdrop-filter: blur(20px);
+-webkit-backdrop-filter: blur(20px);
+border: 1px solid rgba(255, 255, 255, 0.08);
+}
+</style>
+</head>
+<body class="bg-brand-dark text-white font-sans overflow-x-hidden antialiased selection:bg-brand-lime selection:text-black">
+
+<!-- AI Loading Preloader Screen -->
+<div id="preloader" class="fixed inset-0 bg-neutral-950 z-[9999] flex flex-col justify-center items-center transition-opacity duration-700">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(163,230,53,0.06)_0%,transparent_70%)] pointer-events-none"></div>
+<div class="relative flex flex-col items-center">
+<div class="flex items-center gap-3 mb-6 animate-pulse">
+<div class="p-3 bg-gradient-to-tr from-brand-lime to-lime-300 rounded-xl shadow-[0_0_30px_rgba(163,230,53,0.3)]">
+<i data-lucide="dumbbell" class="w-10 h-10 text-black font-extrabold rotate-45"></i>
+</div>
+<span class="text-3xl font-black tracking-widest text-white uppercase italic font-syne">
+JAIRAJ<span class="text-brand-lime">FITNESS</span>
+</span>
+</div>
+
+<div class="relative w-20 h-20 mb-6">
+<div class="absolute inset-0 border-4 border-neutral-900 rounded-full"></div>
+<div class="absolute inset-0 border-4 border-t-brand-lime rounded-full animate-spin"></div>
+<div class="absolute inset-0 flex items-center justify-center text-[9px] text-brand-lime font-bold tracking-widest uppercase">
+LOADING
+</div>
+</div>
+<p class="text-neutral-400 text-xs tracking-widest uppercase animate-pulse">Transforming Body • Building Legacy</p>
+</div>
+</div>
+
+<!-- Premium Header Navbar -->
+<header id="navbar" class="fixed top-0 left-0 w-full z-40 transition-all duration-300 py-5">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+
+<!-- Logo -->
+<a href="#home" class="flex items-center gap-2 cursor-pointer">
+<div class="p-2 bg-brand-lime rounded-lg shadow-[0_0_15px_rgba(163,230,53,0.4)]">
+<i data-lucide="dumbbell" class="w-5 h-5 text-black font-black rotate-45"></i>
+</div>
+<span class="text-xl font-black tracking-widest uppercase italic font-syne">
+JAIRAJ<span class="text-brand-lime">FIT</span>
+</span>
+</a>
+
+<!-- Desktop Links -->
+<nav class="hidden lg:flex items-center gap-6">
+<a href="#home" class="text-xs font-semibold tracking-wider text-neutral-300 hover:text-brand-lime uppercase transition-colors relative group py-2">Home Base<span class="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-lime transition-all duration-300 group-hover:w-full"></span></a>
+<a href="#about" class="text-xs font-semibold tracking-wider text-neutral-300 hover:text-brand-lime uppercase transition-colors relative group py-2">Brand DNA<span class="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-lime transition-all duration-300 group-hover:w-full"></span></a>
+<a href="#programs" class="text-xs font-semibold tracking-wider text-neutral-300 hover:text-brand-lime uppercase transition-colors relative group py-2">Training Programs<span class="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-lime transition-all duration-300 group-hover:w-full"></span></a>
+<a href="#bmi-calc" class="text-xs font-semibold tracking-wider text-neutral-300 hover:text-brand-lime uppercase transition-colors relative group py-2">BMI Calculator<span class="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-lime transition-all duration-300 group-hover:w-full"></span></a>
+<a href="#transformations" class="text-xs font-semibold tracking-wider text-neutral-300 hover:text-brand-lime uppercase transition-colors relative group py-2">Transformations<span class="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-lime transition-all duration-300 group-hover:w-full"></span></a>
+<a href="#pricing" class="text-xs font-semibold tracking-wider text-neutral-300 hover:text-brand-lime uppercase transition-colors relative group py-2">Membership Plans<span class="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-lime transition-all duration-300 group-hover:w-full"></span></a>
+<a href="#reviews" class="text-xs font-semibold tracking-wider text-neutral-300 hover:text-brand-lime uppercase transition-colors relative group py-2">Reviews<span class="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-lime transition-all duration-300 group-hover:w-full"></span></a>
+<a href="#contact" class="text-xs font-semibold tracking-wider text-neutral-300 hover:text-brand-lime uppercase transition-colors relative group py-2">Contact<span class="absolute bottom-0 left-0 w-0 h-[2px] bg-brand-lime transition-all duration-300 group-hover:w-full"></span></a>
+</nav>
+
+<!-- CTA Actions -->
+<div class="hidden lg:flex items-center gap-4">
+<button onclick="openModal('trialModal')" class="text-xs font-bold tracking-widest text-white uppercase border border-neutral-800 hover:border-brand-lime rounded-xl px-5 py-3 transition-all hover:bg-neutral-900">
+Free Trial Pass
+</button>
+<button onclick="openModal('joinModal')" class="text-xs font-bold tracking-widest text-black bg-brand-lime hover:bg-lime-300 hover:shadow-[0_0_20px_rgba(163,230,53,0.4)] rounded-xl px-6 py-3 transition-all uppercase font-syne">
+Join Elite Club
+</button>
+</div>
+
+<!-- Hamburger Button -->
+<button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-white hover:text-brand-lime transition-colors focus:outline-none">
+<i data-lucide="menu" id="hamburgerIcon" class="w-7 h-7"></i>
+</button>
+</div>
+
+<!-- Mobile Menu Flyout -->
+<div id="mobileMenu" class="hidden fixed inset-0 w-full h-screen bg-neutral-950/98 backdrop-blur-2xl z-50 flex flex-col p-6 animate-fadeIn">
+<div class="flex justify-between items-center mb-10">
+<span class="text-2xl font-black tracking-wider uppercase italic font-syne">
+JAIRAJ<span class="text-brand-lime">FIT</span>
+</span>
+<button onclick="toggleMobileMenu()" class="p-2 border border-neutral-800 rounded-full hover:bg-neutral-900">
+<i data-lucide="x" class="w-6 h-6 text-brand-lime"></i>
+</button>
+</div>
+
+<div class="flex flex-col gap-5 text-center overflow-y-auto max-h-[60vh] py-4">
+<a href="#home" onclick="toggleMobileMenu()" class="text-lg font-bold uppercase tracking-widest text-neutral-300 hover:text-brand-lime">Home</a>
+<a href="#about" onclick="toggleMobileMenu()" class="text-lg font-bold uppercase tracking-widest text-neutral-300 hover:text-brand-lime">About</a>
+<a href="#programs" onclick="toggleMobileMenu()" class="text-lg font-bold uppercase tracking-widest text-neutral-300 hover:text-brand-lime">Programs</a>
+<a href="#bmi-calc" onclick="toggleMobileMenu()" class="text-lg font-bold uppercase tracking-widest text-neutral-300 hover:text-brand-lime">BMI Calculator</a>
+<a href="#transformations" onclick="toggleMobileMenu()" class="text-lg font-bold uppercase tracking-widest text-neutral-300 hover:text-brand-lime">Transformations</a>
+<a href="#pricing" onclick="toggleMobileMenu()" class="text-lg font-bold uppercase tracking-widest text-neutral-300 hover:text-brand-lime">Membership Plans</a>
+<a href="#reviews" onclick="toggleMobileMenu()" class="text-lg font-bold uppercase tracking-widest text-neutral-300 hover:text-brand-lime">Reviews</a>
+<a href="#contact" onclick="toggleMobileMenu()" class="text-lg font-bold uppercase tracking-widest text-neutral-300 hover:text-brand-lime">Contact</a>
+</div>
+
+<div class="mt-auto flex flex-col gap-4">
+<button onclick="toggleMobileMenu(); openModal('trialModal')" class="w-full text-center py-4 rounded-xl border border-neutral-800 hover:border-brand-lime text-sm font-black uppercase tracking-widest">
+Book Free Trial
+</button>
+<button onclick="toggleMobileMenu(); openModal('joinModal')" class="w-full text-center py-4 bg-brand-lime text-black hover:bg-lime-300 rounded-xl text-sm font-black uppercase tracking-widest shadow-lg">
+Join Now (WhatsApp)
+</button>
+</div>
+</div>
+</header>
+
+<!-- Cinematic Hero Section -->
+<section id="home" class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+<!-- Ambient Cinematic Background Visual -->
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1920&auto=format&fit=crop')] bg-cover bg-center brightness-50 z-0"></div>
+<!-- Dark Overlay Gradients -->
+<div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/75 to-transparent z-0"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-brand-dark/95 to-transparent opacity-90 z-0"></div>
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(163,230,53,0.1)_0%,transparent_50%)] pointer-events-none z-0"></div>
+
+<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left z-10 w-full">
+<div class="max-w-4xl">
+<!-- Animated Badge Indicator -->
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-lime/10 border border-brand-lime/25 mb-6 animate-pulse">
+<i data-lucide="sparkles" class="w-4 h-4 text-brand-lime"></i>
+<span class="text-[10px] sm:text-xs font-black uppercase tracking-widest text-brand-lime">
+BELAGAVI'S LARGEST LUXURY FITNESS ARENA
+</span>
+</div>
+
+<h1 class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tight leading-none mb-6 font-syne text-white italic">
+TRANSFORM YOUR <span class="text-outline-lime">BODY.</span> <br>
+BUILD YOUR <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-lime to-lime-300 drop-shadow-[0_0_20px_rgba(163,230,53,0.2)]">LEGACY.</span>
+</h1>
+
+<p class="text-neutral-300 text-sm sm:text-lg md:text-xl font-medium tracking-wide mb-10 max-w-2xl leading-relaxed">
+Belagavi’s premier elite gym. Built with biomechanically designed weights, power crossfit structures, and custom recovery spaces to fuel exceptional human transformations.
+</p>
+
+<!-- Responsive CTAs -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 max-w-md sm:max-w-2xl">
+<button onclick="openModal('joinModal')" class="group relative flex items-center justify-center gap-3 bg-brand-lime hover:bg-lime-300 text-black font-extrabold tracking-widest uppercase text-xs sm:text-sm px-8 py-5 rounded-xl transition-all duration-300 shadow-[0_5px_30px_rgba(163,230,53,0.25)] hover:shadow-[0_0_35px_rgba(163,230,53,0.5)]">
+<span>Join Elite Club</span>
+<i data-lucide="chevron-right" class="w-5 h-5 transition-transform group-hover:translate-x-1"></i>
+</button>
+
+<button onclick="openModal('trialModal')" class="flex items-center justify-center gap-2 bg-neutral-900/80 hover:bg-neutral-800 text-white font-extrabold tracking-widest uppercase text-xs sm:text-sm px-8 py-5 rounded-xl border border-neutral-800 hover:border-brand-lime/40 transition-all backdrop-blur-md">
+Book Free Trial
+</button>
+
+<a href="#bmi-calc" class="flex items-center justify-center gap-2 text-brand-lime hover:text-white font-extrabold tracking-widest uppercase text-xs sm:text-sm px-4 py-4 transition-colors group">
+<i data-lucide="calculator" class="w-5 h-5 transition-transform group-hover:rotate-12"></i>
+<span>Calculate BMI</span>
+</a>
+</div>
+
+<!-- Stats Overview Row -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-12 border-t border-neutral-900 max-w-2xl text-left">
+<div>
+<div class="text-3xl font-black text-white font-syne">203+</div>
+<div class="text-[9px] text-neutral-400 font-bold tracking-widest uppercase mt-1">Happy Members</div>
+</div>
+<div>
+<div class="text-3xl font-black text-brand-lime font-syne">8+</div>
+<div class="text-[9px] text-neutral-400 font-bold tracking-widest uppercase mt-1">Training Programs</div>
+</div>
+<div>
+<div class="text-3xl font-black text-white font-syne">4.2★</div>
+<div class="text-[9px] text-neutral-400 font-bold tracking-widest uppercase mt-1">Highly Rated</div>
+</div>
+<div>
+<div class="text-3xl font-black text-brand-lime font-syne">10+</div>
+<div class="text-[9px] text-neutral-400 font-bold tracking-widest uppercase mt-1">Expert Coaches</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer z-10 hidden md:block">
+<a href="#about" class="w-6 h-10 rounded-full border-2 border-neutral-700 flex justify-center pt-1.5 hover:border-brand-lime transition-colors">
+<div class="w-1 h-1.5 bg-brand-lime rounded-full"></div>
+</a>
+</div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-24 relative border-t border-neutral-900 bg-brand-dark overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+
+<!-- Graphic Grid Layout collage (Left Column) -->
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-44 h-44 bg-brand-lime/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="relative group overflow-hidden rounded-2xl border border-neutral-800 shadow-xl">
+<img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=400&auto=format&fit=crop" alt="Rig equipment" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-700 brightness-75">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<span class="absolute bottom-4 left-4 text-[10px] font-black uppercase tracking-widest text-brand-lime">Elite Rig</span>
+</div>
+<div class="relative group overflow-hidden rounded-2xl border border-neutral-800 shadow-xl">
+<img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=400&auto=format&fit=crop" alt="Cardio" class="w-full h-60 object-cover transform group-hover:scale-105 transition duration-700 brightness-75">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<span class="absolute bottom-4 left-4 text-[10px] font-black uppercase tracking-widest text-brand-lime">Cardio Deck</span>
+</div>
+</div>
+<div class="space-y-4 pt-8">
+<div class="relative group overflow-hidden rounded-2xl border border-neutral-800 shadow-xl">
+<img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=400&auto=format&fit=crop" alt="Weight training" class="w-full h-60 object-cover transform group-hover:scale-105 transition duration-700 brightness-75">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<span class="absolute bottom-4 left-4 text-[10px] font-black uppercase tracking-widest text-brand-lime">Hypertrophy Zone</span>
+</div>
+<div class="relative group overflow-hidden rounded-2xl border border-neutral-800 shadow-xl">
+<img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=400&auto=format&fit=crop" alt="Personal training" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-700 brightness-75">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<span class="absolute bottom-4 left-4 text-[10px] font-black uppercase tracking-widest text-brand-lime">Group Arena</span>
+</div>
+</div>
+</div>
+
+<!-- Floater badge -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-neutral-900/95 border border-neutral-800 px-6 py-5 rounded-2xl text-center shadow-2xl max-w-xs backdrop-blur-xl">
+<i data-lucide="award" class="w-8 h-8 text-brand-lime mx-auto mb-2 animate-bounce"></i>
+<span class="text-3xl font-black text-white block font-syne">203+</span>
+<span class="text-[10px] text-neutral-400 font-bold uppercase tracking-widest">Happy Belagavi Members</span>
+</div>
+</div>
+
+<!-- Descriptive column (Right Column) -->
+<div>
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-3">WHO WE ARE</span>
+<h2 class="text-3xl sm:text-5xl font-black uppercase italic tracking-tight mb-6 font-syne leading-none">
+JAIRAJ FITNESS CO. <br>
+<span class="text-neutral-500">BELAGAVI’S BENCHMARK GYM</span>
+</h2>
+
+<p class="text-neutral-300 text-sm leading-relaxed mb-6">
+Jairaj Fitness is engineered for individuals who refuse average performance. Our premier facility is home to advanced barbell setups, rhythmic aerobic studios, and intense HIIT tracks.
+</p>
+
+<p class="text-neutral-400 text-xs leading-relaxed mb-8">
+We merge expert coaching methodologies, custom nutritional blueprints, and professional recovery services to guide you on a comprehensive physical transformation journey.
+</p>
+
+<!-- Features Pill grid -->
+<div class="grid sm:grid-cols-2 gap-4 mb-8">
+<div class="flex items-center gap-3 p-4 bg-neutral-900/40 rounded-xl border border-neutral-900 hover:border-neutral-800 transition-colors">
+<div class="p-2 bg-neutral-950 rounded-lg text-brand-lime">
+<i data-lucide="shield-check" class="w-5 h-5"></i>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase text-white">4.2★ Star Standard</h4>
+<p class="text-[10px] text-neutral-400 mt-0.5">Premier hygiene & premium setup</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-4 bg-neutral-900/40 rounded-xl border border-neutral-900 hover:border-neutral-800 transition-colors">
+<div class="p-2 bg-neutral-950 rounded-lg text-brand-lime">
+<i data-lucide="zap" class="w-5 h-5"></i>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase text-white">Elite Equipment</h4>
+<p class="text-[10px] text-neutral-400 mt-0.5">Biomechanically calculated machines</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-4 bg-neutral-900/40 rounded-xl border border-neutral-900 hover:border-neutral-800 transition-colors">
+<div class="p-2 bg-neutral-950 rounded-lg text-brand-lime">
+<i data-lucide="users" class="w-5 h-5"></i>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase text-white">HIIT & CrossFit</h4>
+<p class="text-[10px] text-neutral-400 mt-0.5">Energetic group communities</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-4 bg-neutral-900/40 rounded-xl border border-neutral-900 hover:border-neutral-800 transition-colors">
+<div class="p-2 bg-neutral-950 rounded-lg text-brand-lime">
+<i data-lucide="coffee" class="w-5 h-5"></i>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase text-white">Spa & Recovery</h4>
+<p class="text-[10px] text-neutral-400 mt-0.5">Post-training deep tissue massage</p>
+</div>
+</div>
+</div>
+
+<div class="flex flex-col sm:flex-row gap-4">
+<button onclick="openModal('joinModal')" class="bg-brand-lime hover:bg-lime-300 text-black text-xs font-black uppercase tracking-widest px-8 py-4 rounded-xl transition-all shadow-md text-center">
+Join Us Today
+</button>
+<a href="#contact" class="border border-neutral-800 hover:border-brand-lime/40 text-white text-xs font-black uppercase tracking-widest px-8 py-4 rounded-xl transition-all text-center">
+Explore Location
+</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Services Section -->
+<section id="programs" class="py-24 border-t border-neutral-900 bg-neutral-900/10 relative">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16">
+<div>
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-3">EXPERIENCE PHYSICAL ADVANCEMENT</span>
+<h2 class="text-3xl sm:text-5xl font-black uppercase italic tracking-tight font-syne">
+OUR CODES OF <span class="text-brand-lime">TRAINING</span>
+</h2>
+</div>
+<p class="text-neutral-400 max-w-sm mt-4 md:mt-0 text-xs leading-relaxed">
+Choose from our specialized programs designed to optimize physiological strength, cardiac endurance, and systematic muscle structure.
+</p>
+</div>
+
+<!-- Service Card grid layout -->
+<div id="services-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Javascript will load the detailed service card templates here dynamically for complete fidelity -->
+</div>
+
+</div>
+</section>
+
+<!-- Biometric BMI Calculator Section -->
+<section id="bmi-calc" class="py-24 relative border-t border-neutral-900 bg-brand-dark overflow-hidden">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-lime/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="max-w-2xl mx-auto text-center mb-16">
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-3">BIOMETRIC SYSTEM</span>
+<h2 class="text-3xl sm:text-5xl font-black uppercase italic tracking-tight font-syne">
+REAL-TIME <span class="text-brand-lime">BMI</span> CALCULATOR
+</h2>
+<p class="text-neutral-400 mt-4 text-xs max-w-md mx-auto">
+Track your height-to-weight alignment instantly. Check your biological bracket and secure matching fitness advice.
+</p>
+</div>
+
+<div class="grid lg:grid-cols-12 gap-12 items-center">
+
+<!-- Inputs controls (Left Card) -->
+<div class="lg:col-span-7 bg-neutral-900/30 border border-neutral-800/80 backdrop-blur-xl p-6 sm:p-8 rounded-3xl">
+<div class="mb-8">
+<label class="text-xs font-black tracking-widest text-neutral-400 uppercase block mb-4">Select Biological Profile</label>
+<div class="grid grid-cols-2 gap-4">
+<button id="bmiGenderMale" onclick="setBMIGender('male')" class="py-3.5 rounded-xl border border-brand-lime bg-brand-lime text-black font-black uppercase tracking-wider text-xs flex items-center justify-center gap-2 transition-all">
+<i data-lucide="user" class="w-4 h-4"></i> Male
+</button>
+<button id="bmiGenderFemale" onclick="setBMIGender('female')" class="py-3.5 rounded-xl border border-neutral-850 bg-neutral-950/40 text-neutral-300 font-bold uppercase tracking-wider text-xs flex items-center justify-center gap-2 transition-all hover:border-neutral-700">
+<i data-lucide="user" class="w-4 h-4"></i> Female
+</button>
+</div>
+</div>
+
+<!-- Sliders panel -->
+<div class="space-y-8">
+<!-- Height slider -->
+<div>
+<div class="flex justify-between items-center mb-2">
+<label class="text-xs font-black tracking-widest text-neutral-400 uppercase">Height</label>
+<span class="text-lg font-black text-brand-lime"><span id="heightValue">175</span> <span class="text-xs text-neutral-500">CM</span></span>
+</div>
+<input id="bmiHeight" type="range" min="120" max="220" value="175" oninput="updateBMI()" class="w-full h-1.5 bg-neutral-950 rounded-lg appearance-none cursor-pointer accent-brand-lime">
+<div class="flex justify-between text-[10px] text-neutral-600 font-black mt-1">
+<span>120 CM</span>
+<span>170 CM</span>
+<span>220 CM</span>
+</div>
+</div>
+
+<!-- Weight slider -->
+<div>
+<div class="flex justify-between items-center mb-2">
+<label class="text-xs font-black tracking-widest text-neutral-400 uppercase">Weight</label>
+<span class="text-lg font-black text-brand-lime"><span id="weightValue">70</span> <span class="text-xs text-neutral-500">KG</span></span>
+</div>
+<input id="bmiWeight" type="range" min="30" max="150" value="70" oninput="updateBMI()" class="w-full h-1.5 bg-neutral-950 rounded-lg appearance-none cursor-pointer accent-brand-lime">
+<div class="flex justify-between text-[10px] text-neutral-600 font-black mt-1">
+<span>30 KG</span>
+<span>90 KG</span>
+<span>150 KG</span>
+</div>
+</div>
+
+<!-- Age slider -->
+<div>
+<div class="flex justify-between items-center mb-2">
+<label class="text-xs font-black tracking-widest text-neutral-400 uppercase">Age</label>
+<span class="text-lg font-black text-brand-lime"><span id="ageValue">25</span> <span class="text-xs text-neutral-500">Yrs</span></span>
+</div>
+<input id="bmiAge" type="range" min="14" max="80" value="25" oninput="updateBMI()" class="w-full h-1.5 bg-neutral-950 rounded-lg appearance-none cursor-pointer accent-brand-lime">
+<div class="flex justify-between text-[10px] text-neutral-600 font-black mt-1">
+<span>14 Yrs</span>
+<span>47 Yrs</span>
+<span>80 Yrs</span>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Live gauge results dashboard (Right Card) -->
+<div class="lg:col-span-5 bg-neutral-900/60 p-6 sm:p-8 rounded-3xl border border-neutral-800 text-center flex flex-col justify-between min-h-[420px]">
+<div>
+<span class="text-xs font-black uppercase tracking-widest text-neutral-500 block mb-6">BIOMETRIC READING</span>
+
+<!-- Physical Rotating Gauge Circle -->
+<div class="relative w-40 h-40 mx-auto mb-6 flex flex-col items-center justify-center">
+<div class="absolute inset-0 rounded-full border-4 border-dashed border-neutral-800"></div>
+
+<!-- Rotatable Needle pointer -->
+<div id="bmiNeedle" class="absolute w-1 h-20 bg-brand-lime origin-bottom rounded-full transition-transform duration-500" style="transform: rotate(0deg); bottom: 50%;"></div>
+
+<!-- Inner indicator circle -->
+<div class="absolute inset-2 bg-neutral-950 rounded-full flex flex-col justify-center items-center shadow-2xl border border-neutral-900">
+<span id="bmiScore" class="text-3xl font-black text-white font-syne">22.9</span>
+<span id="bmiCategory" class="text-[10px] text-brand-lime font-black tracking-widest uppercase mt-1">Normal</span>
+</div>
+</div>
+
+<!-- Recommendation box -->
+<div class="bg-neutral-950/50 p-4 rounded-2xl border border-neutral-900 text-left">
+<span class="text-[9px] font-black tracking-widest text-brand-lime uppercase block mb-1">Tailored Action</span>
+<p id="bmiAdvice" class="text-neutral-300 text-xs leading-relaxed">
+Maintain this superb balance with high-tempo metabolic routines and consistent weight loading programs.
+</p>
+</div>
+</div>
+
+<!-- Direct Consult CTA -->
+<button onclick="dispatchBMIConsult()" class="w-full bg-brand-lime hover:bg-lime-300 text-black font-extrabold uppercase tracking-widest text-xs py-4 rounded-xl shadow-[0_4px_25px_rgba(163,230,53,0.25)] transition-all flex items-center justify-center gap-2 mt-6">
+<span>Free Consult via WhatsApp</span>
+<i data-lucide="chevron-right" class="w-4 h-4"></i>
+</button>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Transformations Section -->
+<section id="transformations" class="py-24 bg-neutral-900/10 border-t border-neutral-900">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-2xl mx-auto text-center mb-16">
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-3">PROOF OF PERFORMANCE</span>
+<h2 class="text-3xl sm:text-5xl font-black uppercase italic tracking-tight font-syne leading-none">
+RESULTS THAT SPEAK <br>
+<span class="text-brand-lime">LOUDER THAN WORDS</span>
+</h2>
+<p class="text-neutral-400 mt-4 text-xs max-w-sm mx-auto">
+Pure commitment, science-backed dietary architecture, and consistent premium workouts yielding life-altering modifications.
+</p>
+</div>
+
+<div class="grid lg:grid-cols-12 gap-12 items-center">
+
+<!-- Slide interactive display (Left Column) -->
+<div class="lg:col-span-7 flex flex-col items-center">
+<span class="text-[10px] font-black text-neutral-400 uppercase tracking-widest mb-3 block">
+Drag Slider Left & Right to Compare Day 1 to Day 180
+</span>
+
+<div id="beforeAfterSlider" class="relative w-full h-[320px] sm:h-[450px] rounded-3xl overflow-hidden border border-neutral-850 shadow-2xl select-none cursor-ew-resize">
+<!-- Before layer -->
+<img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=800&auto=format&fit=crop" alt="Day 1" class="absolute inset-0 w-full h-full object-cover pointer-events-none brightness-50">
+<div class="absolute top-4 left-4 bg-neutral-950/80 backdrop-blur-md px-3 py-1.5 rounded-full text-[9px] font-black text-red-500 uppercase tracking-widest border border-red-500/20">
+BEFORE (Day 1)
+</div>
+
+<!-- After clipping container -->
+<div id="afterClippingContainer" class="absolute inset-0 overflow-hidden pointer-events-none" style="width: 50%;">
+<img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=800&auto=format&fit=crop" alt="Day 180" class="absolute inset-0 max-w-none h-full object-cover brightness-105" style="width: 700px;">
+<div class="absolute top-4 left-4 bg-brand-lime px-3 py-1.5 rounded-full text-[9px] font-black text-black uppercase tracking-widest shadow-lg whitespace-nowrap">
+AFTER (Day 180)
+</div>
+</div>
+
+<!-- Dividing control bar -->
+<div id="dividerBar" class="absolute top-0 bottom-0 w-1 bg-brand-lime pointer-events-none shadow-[0_0_15px_rgba(163,230,53,0.8)] animate-pulse" style="left: 50%;">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-brand-lime text-black flex items-center justify-center font-black shadow-xl">
+↔
+</div>
+</div>
+</div>
+</div>
+
+<!-- Testimonials details (Right Column) -->
+<div class="lg:col-span-5 space-y-6">
+<div class="p-6 bg-neutral-900/50 rounded-2xl border border-neutral-800">
+<span class="text-[9px] font-black tracking-widest text-brand-lime uppercase block mb-1">Body Architecture Tier</span>
+<h4 class="text-lg font-black text-white uppercase italic font-syne">Amit's Power Transformation</h4>
+<p class="text-neutral-400 text-xs mb-4 leading-relaxed">"I entered the gym with persistent lower-back pain. Our trainers modified my hip biomechanics completely. The results have been absolute bliss."</p>
+<div class="flex gap-4 text-[9px] font-black uppercase tracking-wider text-neutral-300">
+<span class="px-2.5 py-1 bg-neutral-950 rounded-lg border border-neutral-850">-22kg Fat Loss</span>
+<span class="px-2.5 py-1 bg-neutral-950 rounded-lg border border-neutral-850">+5kg Muscle Mass</span>
+</div>
+</div>
+
+<div class="p-6 bg-neutral-900/50 rounded-2xl border border-neutral-800">
+<span class="text-[9px] font-black tracking-widest text-brand-lime uppercase block mb-1">Stamina & Strength Gain</span>
+<h4 class="text-lg font-black text-white uppercase italic font-syne">Kiran's Mass Transformation</h4>
+<p class="text-neutral-400 text-xs mb-4 leading-relaxed">"Gaining systematic skeletal muscle was a mountain for me. The structured barbell setups here streamlined my progressive hypertrophy targets."</p>
+<div class="flex gap-4 text-[9px] font-black uppercase tracking-wider text-neutral-300">
+<span class="px-2.5 py-1 bg-neutral-950 rounded-lg border border-neutral-850">+12kg Muscle Gain</span>
+<span class="px-2.5 py-1 bg-neutral-950 rounded-lg border border-neutral-850">4 Months</span>
+</div>
+</div>
+
+<button onclick="openModal('joinModal')" class="w-full bg-brand-lime hover:bg-lime-300 text-black font-extrabold uppercase tracking-widest text-xs py-4 rounded-xl shadow-md transition-all text-center">
+Write Your Own Success Story
+</button>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Membership Plans Section -->
+<section id="pricing" class="py-24 relative border-t border-neutral-900 bg-neutral-900/5 overflow-hidden">
+<div class="absolute top-[30%] left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-brand-lime/5 rounded-full blur-[130px] pointer-events-none"></div>
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="max-w-2xl mx-auto text-center mb-16">
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-3">MEMBERSHIP PROGRAMS</span>
+<h2 class="text-3xl sm:text-5xl font-black uppercase italic tracking-tight font-syne leading-none">
+INVEST IN <span class="text-brand-lime">YOUR PHYSIQUE</span>
+</h2>
+<p class="text-neutral-400 mt-4 text-xs max-w-sm mx-auto">
+No complex hidden criteria. Choose your transformation timeline and claim complete access to Jairaj fitness assets.
+</p>
+</div>
+
+<!-- Pricing Grid -->
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+
+<!-- Monthly Plan -->
+<div class="bg-neutral-900/40 p-8 rounded-3xl border border-neutral-800/80 flex flex-col justify-between hover:border-neutral-700 transition-colors">
+<div>
+<span class="text-[10px] font-black text-neutral-400 uppercase tracking-widest block mb-4">Starter Pass</span>
+<h3 class="text-2xl font-black uppercase italic tracking-wide text-white mb-2 font-syne">Monthly Tier</h3>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="text-4xl font-black text-white">₹1,500</span>
+<span class="text-neutral-500 font-bold uppercase text-[10px]">/ month</span>
+</div>
+
+<div class="border-t border-neutral-850 py-6 space-y-4 text-xs text-neutral-300">
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Complete Gym floor access</span>
+</div>
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Free trainer orientation pass</span>
+</div>
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Premium locker & shower locker</span>
+</div>
+<div class="flex items-center gap-2.5 text-neutral-600 line-through">
+<i data-lucide="x" class="w-4 h-4 shrink-0"></i>
+<span>CrossFit Group slot bookings</span>
+</div>
+<div class="flex items-center gap-2.5 text-neutral-600 line-through">
+<i data-lucide="x" class="w-4 h-4 shrink-0"></i>
+<span>Steam bath/spa sessions</span>
+</div>
+</div>
+</div>
+
+<button onclick="dispatchPricingSelect('Monthly Tier (₹1,500/Month)')" class="w-full text-center py-3.5 rounded-xl bg-neutral-950 hover:bg-neutral-900 border border-neutral-800 text-[10px] font-black tracking-widest uppercase text-white transition-colors mt-8">
+Acquire Slot Pass
+</button>
+</div>
+
+<!-- Annual Premium Plan (Glow Highlighting) -->
+<div class="bg-neutral-900/60 p-8 rounded-3xl border-2 border-brand-lime relative flex flex-col justify-between shadow-[0_15px_40px_rgba(163,230,53,0.12)] transform lg:-translate-y-4">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1.5 bg-brand-lime text-black text-[9px] font-black tracking-widest rounded-full uppercase shadow-md font-syne">
+Highly Recommended Value
+</div>
+
+<div>
+<span class="text-[10px] font-black text-brand-lime uppercase tracking-widest block mb-4 mt-2">Legacy Builder</span>
+<h3 class="text-2xl font-black uppercase italic tracking-wide text-white mb-2 font-syne">Annual Premium</h3>
+<div class="flex items-baseline gap-1 mb-4">
+<span class="text-5xl font-black text-white">₹10,500</span>
+<span class="text-neutral-400 font-bold uppercase text-[10px]">/ year</span>
+</div>
+<p class="text-[10px] text-brand-lime font-bold mb-6">Saves more than ₹7,500 compared to monthly billing!</p>
+
+<div class="border-t border-neutral-850 py-6 space-y-4 text-xs text-neutral-300">
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Full 365 Days Premium Floor Access</span>
+</div>
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>4 Complimentary Personal training assessment passes</span>
+</div>
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Unlimited Group HIIT & aerobic tracks</span>
+</div>
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Weekly custom biometric evaluations</span>
+</div>
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>2 Free steam bath/spa sessions monthly</span>
+</div>
+</div>
+</div>
+
+<div class="space-y-3 mt-8">
+<button onclick="dispatchPricingSelect('Annual Premium Tier (₹10,500/Year)')" class="w-full text-center py-4 rounded-xl bg-brand-lime hover:bg-lime-300 text-black text-[10px] font-black tracking-widest uppercase shadow-lg transition-all">
+Secure Spot Pass Instantly
+</button>
+</div>
+</div>
+
+<!-- 3-Month Personal Training Hybrid -->
+<div class="bg-neutral-900/40 p-8 rounded-3xl border border-neutral-800/80 flex flex-col justify-between hover:border-neutral-700 transition-colors">
+<div>
+<span class="text-[10px] font-black text-neutral-400 uppercase tracking-widest block mb-4">Focused Elite Coaching</span>
+<h3 class="text-2xl font-black uppercase italic tracking-wide text-white mb-2 font-syne">3-Month Platinum PT</h3>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="text-4xl font-black text-white">₹15,000</span>
+<span class="text-neutral-500 font-bold uppercase text-[10px]">/ 3 months</span>
+</div>
+
+<div class="border-t border-neutral-850 py-6 space-y-4 text-xs text-neutral-300">
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Personal Coach allocated daily (1-on-1)</span>
+</div>
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Custom skeletal alignment and form diagnostics</span>
+</div>
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Individually custom mapped diet profiles</span>
+</div>
+<div class="flex items-center gap-2.5">
+<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i>
+<span>Complimentary monthly recovery massages</span>
+</div>
+</div>
+</div>
+
+<button onclick="dispatchPricingSelect('3-Month Platinum PT (₹15,000)')" class="w-full text-center py-3.5 rounded-xl bg-neutral-950 hover:bg-neutral-900 border border-neutral-800 text-[10px] font-black tracking-widest uppercase text-white transition-colors mt-8">
+Inquire Platinum Program
+</button>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Reviews Section -->
+<section id="reviews" class="py-24 relative border-t border-neutral-900 bg-brand-dark">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-2xl mx-auto text-center mb-16">
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-3">TESTIMONIAL ARCHIVES</span>
+<h2 class="text-3xl sm:text-5xl font-black uppercase italic tracking-tight font-syne leading-none">
+COMMUNITY CHRONICLES
+</h2>
+<p class="text-neutral-400 mt-4 text-xs max-w-sm mx-auto">
+Discover genuine stories of physical restructuring, stamina gains, and fat loss from dedicated members across Belagavi.
+</p>
+</div>
+
+<!-- Interactive testimonial frame -->
+<div class="max-w-3xl mx-auto relative bg-neutral-900/30 p-8 sm:p-12 rounded-3xl border border-neutral-800/80 backdrop-blur-xl">
+<div class="absolute top-6 right-8 text-7xl text-brand-lime/10 font-serif pointer-events-none">“</div>
+
+<div id="reviewSlideContainer" class="flex flex-col items-center text-center transition-all duration-300">
+<!-- Javascript will render active testimonials slide here dynamic and beautifully -->
+</div>
+
+<!-- Custom slider navigation dots -->
+<div id="reviewDots" class="flex justify-center gap-3 mt-10">
+<!-- Dots generated in JS -->
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-24 border-t border-neutral-900 bg-brand-dark relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-start">
+
+<!-- Contact info & Map (Left Column) -->
+<div>
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-3">FIND YOUR ARENA</span>
+<h2 class="text-3xl sm:text-5xl font-black uppercase italic tracking-tight font-syne mb-10 leading-none">
+VISIT OUR <span class="text-brand-lime">HQ</span>
+</h2>
+
+<div class="space-y-6 text-neutral-300 mb-10">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-neutral-900 rounded-xl border border-neutral-850 text-brand-lime">
+<i data-lucide="map-pin" class="w-6 h-6"></i>
+</div>
+<div>
+<h4 class="text-xs font-bold text-white uppercase tracking-wider">HQ Address Location</h4>
+<p class="text-xs text-neutral-400 mt-1.5 leading-relaxed">
+Beside Lokmanya Society Head Office Road, <br>
+Belagavi, Karnataka 590006
+</p>
+</div>
+</div>
+
+<div class="flex items-start gap-4">
+<div class="p-3 bg-neutral-900 rounded-xl border border-neutral-850 text-brand-lime">
+<i data-lucide="phone" class="w-6 h-6"></i>
+</div>
+<div>
+<h4 class="text-xs font-bold text-white uppercase tracking-wider">Hotline Desk Contact</h4>
+<p class="text-xs text-neutral-400 mt-1.5 hover:text-brand-lime transition-colors">
+<a href="tel:+917795559029">+91 77955 59029</a>
+</p>
+</div>
+</div>
+
+<div class="flex items-start gap-4">
+<div class="p-3 bg-neutral-900 rounded-xl border border-neutral-850 text-brand-lime">
+<i data-lucide="clock" class="w-6 h-6"></i>
+</div>
+<div>
+<h4 class="text-xs font-bold text-white uppercase tracking-wider">Operating Schedule</h4>
+<p class="text-xs text-neutral-400 mt-1.5 leading-relaxed">
+Monday - Saturday: 05:00 AM - 10:00 PM <br>
+Sunday: 06:00 AM - 11:00 AM (Group Sessions Special)
+</p>
+</div>
+</div>
+</div>
+
+<!-- Instant location CTAs -->
+<div class="flex flex-wrap gap-4 mb-8">
+<a href="tel:+917795559029" class="bg-brand-lime hover:bg-lime-300 text-black font-extrabold uppercase tracking-widest text-[10px] px-6 py-4 rounded-xl transition-all flex items-center gap-2">
+<i data-lucide="phone" class="w-4 h-4"></i>
+<span>Call Hotline Desk</span>
+</a>
+<a href="https://maps.google.com/?q=Beside+Lokmanya+Society+Head+Office+Road,+Belagavi,+Karnataka+590006" target="_blank" class="bg-neutral-900 hover:bg-neutral-850 border border-neutral-800 text-white font-extrabold uppercase tracking-widest text-[10px] px-6 py-4 rounded-xl transition-all flex items-center gap-2">
+<i data-lucide="map-pin" class="w-4 h-4"></i>
+<span>Open In Google Maps</span>
+</a>
+</div>
+
+<!-- Responsive Google Maps Embed -->
+<div class="w-full h-60 rounded-3xl overflow-hidden border border-neutral-850">
+<iframe title="Jairaj Fitness HQ Area Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.214486603417!2d74.50571617593256!3d15.845348984803713!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbf669ff81f62c5%3A0xe546b3842c235775!2sLokmanya%20Multipurpose%20Co-Op%20Society%20Ltd.%20(Head%20Office)!5e0!3m2!1sen!2sin!4v1716000000000!5m2!1sen!2sin" class="w-full h-full border-0 grayscale invert opacity-75 hover:opacity-100 transition-opacity" allowfullscreen="" loading="lazy"></iframe>
+</div>
+</div>
+
+<!-- Inquiry dispatch dashboard (Right Column) -->
+<div class="bg-neutral-900/40 p-6 sm:p-8 rounded-3xl border border-neutral-800 backdrop-blur-md">
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-3">INSTANT DISPATCH</span>
+<h3 class="text-2xl font-black uppercase italic tracking-wide text-white mb-6 font-syne">SUBMIT QUERY</h3>
+
+<form onsubmit="handleContactSubmit(event)" class="space-y-6">
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-2">My Full Name</label>
+<input type="text" id="contactName" required placeholder="Enter your full name" class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-3.5 text-xs text-white focus:outline-none focus:border-brand-lime transition-colors">
+</div>
+
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-2">My Contact Phone</label>
+<input type="tel" id="contactPhone" required placeholder="Enter 10 digit phone number" class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-3.5 text-xs text-white focus:outline-none focus:border-brand-lime transition-colors">
+</div>
+
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-2">My Question</label>
+<textarea id="contactMessage" rows="4" required placeholder="Describe what you want to inquire (e.g. Aerobics timings, customized diet formats)..." class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-3.5 text-xs text-white focus:outline-none focus:border-brand-lime transition-colors resize-none"></textarea>
+</div>
+
+<button type="submit" class="w-full bg-brand-lime hover:bg-lime-300 text-black font-extrabold uppercase tracking-widest text-xs py-4 rounded-xl transition-all shadow-md flex items-center justify-center gap-2">
+<span>Submit to WhatsApp Desk</span>
+<i data-lucide="chevron-right" class="w-4 h-4"></i>
+</button>
+</form>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Footer Section -->
+<footer class="bg-neutral-950 border-t border-neutral-900 pt-16 pb-8 text-neutral-400 relative overflow-hidden">
+<div class="absolute bottom-0 right-0 w-80 h-80 bg-brand-lime/5 rounded-full blur-[110px] pointer-events-none"></div>
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid md:grid-cols-3 gap-12 mb-12">
+
+<!-- Logo & brand summary column -->
+<div class="space-y-4">
+<div class="flex items-center gap-2">
+<div class="p-2 bg-brand-lime rounded-lg">
+<i data-lucide="dumbbell" class="w-5 h-5 text-black rotate-45"></i>
+</div>
+<span class="text-xl font-black tracking-widest uppercase italic text-white font-syne">
+JAIRAJ<span class="text-brand-lime">FIT</span>
+</span>
+</div>
+<p class="text-xs leading-relaxed text-neutral-400">
+Belagavi's supreme premium fitness facility configured for serious physical advancement, posture rehabilitation, and cardiovascular dynamic development.
+</p>
+<div class="flex gap-3 pt-2">
+<a href="https://instagram.com" target="_blank" class="w-8 h-8 rounded-full bg-neutral-900 hover:bg-neutral-850 flex items-center justify-center text-neutral-400 hover:text-brand-lime transition-colors">
+<i data-lucide="instagram" class="w-4 h-4"></i>
+</a>
+<a href="https://facebook.com" target="_blank" class="w-8 h-8 rounded-full bg-neutral-900 hover:bg-neutral-850 flex items-center justify-center text-neutral-400 hover:text-brand-lime transition-colors">
+<i data-lucide="facebook" class="w-4 h-4"></i>
+</a>
+</div>
+</div>
+
+<!-- Navigation Columns -->
+<div>
+<h4 class="text-xs font-black uppercase text-white tracking-widest mb-4">Quick Navigation</h4>
+<ul class="space-y-2 text-xs">
+<li><a href="#home" class="hover:text-brand-lime transition-colors">Home Base</a></li>
+<li><a href="#about" class="hover:text-brand-lime transition-colors">Brand DNA</a></li>
+<li><a href="#programs" class="hover:text-brand-lime transition-colors">Training Programs</a></li>
+<li><a href="#bmi-calc" class="hover:text-brand-lime transition-colors">BMI Biometrics</a></li>
+<li><a href="#transformations" class="hover:text-brand-lime transition-colors">Testimonial Slider</a></li>
+</ul>
+</div>
+
+<!-- System programs list -->
+<div>
+<h4 class="text-xs font-black uppercase text-white tracking-widest mb-4">Core Systems</h4>
+<ul class="space-y-2 text-xs">
+<li><a href="#programs" class="hover:text-brand-lime transition-colors">Power Barbell Area</a></li>
+<li><a href="#programs" class="hover:text-brand-lime transition-colors">Cardio HIIT Studios</a></li>
+<li><a href="#programs" class="hover:text-brand-lime transition-colors">Dynamic Aerobics Setups</a></li>
+<li><a href="#programs" class="hover:text-brand-lime transition-colors">Deep Post-Workout Spa</a></li>
+</ul>
+</div>
+
+</div>
+
+<!-- Footer copyright alignment -->
+<div class="border-t border-neutral-900 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-center">
+<p class="text-[9px] text-neutral-500 font-bold uppercase tracking-widest">
+© 2026 JAIRAJ FITNESS GYM • CODESIGNED BY PREMIUM ARCHITECTS. ALL RIGHTS RESERVED.
+</p>
+<div class="flex gap-4 text-[9px] font-bold uppercase tracking-widest">
+<button onclick="openModal('joinModal')" class="hover:text-white transition-colors">Terms of entry</button>
+<span>•</span>
+<button onclick="openModal('trialModal')" class="hover:text-white transition-colors">Privacy codes</button>
+</div>
+</div>
+</div>
+</footer>
+
+<!-- Floating Assistance elements -->
+<div class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
+
+<!-- Live help box widget -->
+<div id="whatsappHelpBox" class="hidden bg-neutral-900/95 border border-neutral-850 rounded-3xl p-6 w-80 sm:w-96 shadow-[0_15px_40px_rgba(0,0,0,0.8)] animate-fadeIn backdrop-blur-xl">
+<div class="flex justify-between items-center mb-4">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-brand-lime animate-pulse"></div>
+<span class="text-xs font-black uppercase tracking-wider text-brand-lime">Jairaj Desk is Online</span>
+</div>
+<button onclick="toggleWhatsAppWidget()" class="p-1 border border-neutral-800 rounded-full hover:bg-neutral-800">
+<i data-lucide="x" class="w-4 h-4 text-white"></i>
+</button>
+</div>
+
+<p class="text-neutral-300 text-xs mb-4 leading-relaxed">
+Hello! I am Vikram. Let me know what you are looking to build - weight gain, fat loss, or private aerobics? Ask me anything below.
+</p>
+
+<form onsubmit="handleWidgetSubmit(event)" class="space-y-3">
+<input type="text" id="widgetInquiryText" required placeholder="Type your inquiry here..." class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-brand-lime">
+<button type="submit" class="w-full bg-brand-lime hover:bg-lime-300 text-black font-black uppercase tracking-widest text-[10px] py-3 rounded-xl transition-all">
+Start Instant WhatsApp Chat
+</button>
+</form>
+</div>
+
+<!-- Float launcher button -->
+<button onclick="toggleWhatsAppWidget()" class="p-4 bg-brand-lime hover:bg-lime-300 text-black rounded-full shadow-[0_4px_25px_rgba(163,230,53,0.5)] transition-transform hover:scale-110 duration-300">
+<i data-lucide="message-circle" class="w-7 h-7 font-black"></i>
+</button>
+</div>
+
+<!-- MODAL 1: PREMIUM MEMBERSHIP JOIN DISPATCH -->
+<div id="joinModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-xl animate-fadeIn">
+<div class="bg-neutral-900 border border-neutral-800 p-6 sm:p-8 rounded-3xl max-w-lg w-full relative">
+<button onclick="closeModal('joinModal')" class="absolute top-6 right-6 p-1 border border-neutral-800 rounded-full hover:bg-neutral-800">
+<i data-lucide="x" class="w-5 h-5 text-brand-lime"></i>
+</button>
+
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-2">JOIN ELITE FITNESS CLUB</span>
+<h3 class="text-2xl font-black uppercase italic text-white mb-6 font-syne">MEMBERSHIP DISPATCH</h3>
+
+<form onsubmit="handleJoinSubmit(event)" class="space-y-4">
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-1">My Full Name</label>
+<input type="text" id="joinName" required placeholder="Enter your full name" class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-lime">
+</div>
+
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-1">WhatsApp Phone Number</label>
+<input type="tel" id="joinPhone" required placeholder="Enter 10-digit number" class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-lime">
+</div>
+
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-1">Target Fitness Program</label>
+<select id="joinPlan" class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-lime">
+<option>Annual Premium Plan</option>
+<option>Monthly Tier</option>
+<option>3-Month Platinum PT</option>
+</select>
+</div>
+
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-1">Your Major Focus</label>
+<select id="joinGoal" class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-lime">
+<option>Muscle Gain</option>
+<option>Fat Shredding</option>
+<option>Aerobics & Stamina</option>
+<option>General Body Conditioning</option>
+</select>
+</div>
+
+<p class="text-[10px] text-neutral-500 leading-relaxed pt-2">
+Upon submitting, we will structure your data parameters and automatically redirect to Jairaj Fitness official WhatsApp agent for dispatch.
+</p>
+
+<button type="submit" class="w-full bg-brand-lime hover:bg-lime-300 text-black font-extrabold uppercase tracking-widest text-xs py-3.5 rounded-xl transition-all shadow-md">
+Confirm Membership Booking
+</button>
+</form>
+</div>
+</div>
+
+<!-- MODAL 2: TRIAL BOOKING PASS DISPATCH -->
+<div id="trialModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-xl animate-fadeIn">
+<div class="bg-neutral-900 border border-neutral-800 p-6 sm:p-8 rounded-3xl max-w-lg w-full relative">
+<button onclick="closeModal('trialModal')" class="absolute top-6 right-6 p-1 border border-neutral-800 rounded-full hover:bg-neutral-800">
+<i data-lucide="x" class="w-5 h-5 text-brand-lime"></i>
+</button>
+
+<span class="text-xs font-black uppercase tracking-widest text-brand-lime block mb-2">TEST THE FITNESS HQ</span>
+<h3 class="text-2xl font-black uppercase italic text-white mb-6 font-syne">CLAIM FREE PASS</h3>
+
+<form onsubmit="handleTrialSubmit(event)" class="space-y-4">
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-1">My Name</label>
+<input type="text" id="trialName" required placeholder="Enter your full name" class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-lime">
+</div>
+
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-1">WhatsApp Number</label>
+<input type="tel" id="trialPhone" required placeholder="Enter 10-digit number" class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-lime">
+</div>
+
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-1">Preferred Date</label>
+<input type="date" id="trialDate" required class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-lime">
+</div>
+
+<div>
+<label class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block mb-1">Select Time Slot</label>
+<select id="trialSlot" class="w-full bg-neutral-950 border border-neutral-850 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-lime">
+<option>Morning (6:00 AM - 9:00 AM)</option>
+<option>Noon (11:00 AM - 2:00 PM)</option>
+<option>Evening (5:00 PM - 8:00 PM)</option>
+</select>
+</div>
+
+<p class="text-[10px] text-neutral-500 leading-relaxed pt-2">
+Guideline rules: Please bring comfortable sport training shoes and individual clean towels to complete entry credentials.
+</p>
+
+<button type="submit" class="w-full bg-brand-lime hover:bg-lime-300 text-black font-extrabold uppercase tracking-widest text-xs py-3.5 rounded-xl transition-all shadow-md">
+Claim Free Entry Pass
+</button>
+</form>
+</div>
+</div>
+
+<!-- MODAL 3: PROGRAM SPECIFIC EXPLORER MODAL -->
+<div id="serviceDetailModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-xl animate-fadeIn">
+<div class="bg-neutral-900 border border-neutral-800 p-6 sm:p-8 rounded-3xl max-w-2xl w-full relative overflow-y-auto max-h-[90vh]">
+<button onclick="closeModal('serviceDetailModal')" class="absolute top-6 right-6 p-1 border border-neutral-800 rounded-full hover:bg-neutral-800">
+<i data-lucide="x" class="w-5 h-5 text-brand-lime"></i>
+</button>
+
+<div class="flex flex-col md:flex-row gap-8">
+<div class="w-full md:w-1/2 rounded-2xl overflow-hidden h-52 md:h-72">
+<img id="modalServiceImg" src="" alt="" class="w-full h-full object-cover">
+</div>
+
+<div class="w-full md:w-1/2 flex flex-col justify-between">
+<div>
+<span class="text-[10px] font-black tracking-widest text-brand-lime uppercase block mb-1">HQ Service Core</span>
+<h3 id="modalServiceTitle" class="text-2xl font-black uppercase text-white font-syne"></h3>
+<p id="modalServiceTagline" class="text-[10px] font-bold text-neutral-400 uppercase tracking-widest italic mb-4"></p>
+
+<p id="modalServiceDesc" class="text-neutral-300 text-xs leading-relaxed mb-6"></p>
+
+<div class="space-y-2 mb-6">
+<span class="text-[10px] font-black tracking-widest text-neutral-400 uppercase block">Program Benefits</span>
+<div id="modalServiceBenefits" class="space-y-1.5">
+<!-- Generated list of bullet details -->
+</div>
+</div>
+</div>
+
+<div class="pt-4 border-t border-neutral-850">
+<div class="flex justify-between text-xs text-neutral-400 mb-4">
+<span>Scheduled Timings:</span>
+<span id="modalServiceTime" class="text-white font-bold"></span>
+</div>
+
+<button id="modalServiceEnrollCTA" onclick="" class="w-full bg-brand-lime hover:bg-lime-300 text-black font-extrabold uppercase tracking-widest text-xs py-3 rounded-xl transition-all">
+Enroll in Program
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- System Configurations Scripting logic -->
+<script>
+const WHATSAPP_PHONE = "+917795559029";
+
+// Program Data array
+const SERVICES = [
+{
+id: 'weight',
+title: 'Weight Training',
+tagline: 'Sculpt your ultimate physique',
+img: 'https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600&auto=format&fit=crop',
+time: '05:00 AM - 10:00 PM',
+benefits: ['Hypertrophy focus', 'Raw strength gains', 'Free weight arena access', 'Elite posture coaching'],
+desc: 'Optimize your potential strength outputs in our pristine weight zone configured with premium luxury plates, power racks, and specialized barbell decks.'
+},
+{
+id: 'hiit',
+title: 'HIIT Classes',
+tagline: 'High intensity fat shredding',
+img: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=600&auto=format&fit=crop',
+time: '06:00 AM - 08:00 PM',
+benefits: ['Intense caloric burn', 'Cardiovascular output tuning', 'Dynamic structural drills', '36Hr post-burn effect boosting'],
+desc: 'Accelerate systemic lipid reduction and build explosive cardio capacity through custom physical intervals managed under high energy tracks.'
+},
+{
+id: 'crossfit',
+title: 'CrossFit Arena',
+tagline: 'Pure athletic elite conditioning',
+img: 'https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=600&auto=format&fit=crop',
+time: '07:00 AM - 09:00 PM',
+benefits: ['Complex functional stamina', 'Compound weight loading', 'Rope climbs & heavy kettlebell sets', 'Team workouts dynamic atmosphere'],
+desc: 'Dominate barrier limits in our custom power CrossFit layout. Features professional pull-up complexes, bumper plates, and Olympic training platforms.'
+},
+{
+id: 'aerobics',
+title: 'Aerobics & Cardio',
+tagline: 'Rhythmic endurance and vigor',
+img: 'https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=600&auto=format&fit=crop',
+time: '08:00 AM - 11:00 AM',
+benefits: ['Heart conditioning output', 'Rhythmic footwork dynamic stamina', 'High-energy endorphin releases', 'Skeletal coordinations enhancement'],
+desc: 'Blend rhythmic agility training with athletic conditioning in a community space crafted to build sustainable cardiovascular foundations.'
+},
+{
+id: 'dance',
+title: 'Dance Fitness',
+tagline: 'Groove your way to peak fitness',
+img: 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop',
+time: '05:00 PM - 07:00 PM',
+benefits: ['Agile muscular response', 'Cardio in disguise', 'Full body coordination tuning', 'High stress reduction values'],
+desc: 'Express dynamic body motion and purge calories. Experience high tempo fitness dance sessions designed for incredible visual and mental releases.'
+},
+{
+id: 'personal',
+title: 'Personal Coaching',
+tagline: 'Custom bio-mechanical physical mapping',
+img: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=600&auto=format&fit=crop',
+time: 'Flexible Reservation',
+benefits: ['1-on-1 expert biomechanical form review', 'Custom tailored caloric mapping', 'Corrective posture mechanics alignment', 'Continuous biological progress logs'],
+desc: 'Collaborate directly with certified experts who configure daily sets, rep ranges, and macros customized to match your individual metabolic structure.'
+},
+{
+id: 'nutrition',
+title: 'Nutrition Consulting',
+tagline: 'Fuel your success scientifically',
+img: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=600&auto=format&fit=crop',
+time: 'By Appointment',
+benefits: ['Accurate macro-nutrient calculations', 'Sustained diet profiling', 'Supplements profiling guidance', 'Continuous meal plan scaling reviews'],
+desc: 'Re-align your daily fuel profile scientifically. Learn dynamic meal structures designed to feed working muscles and reduce persistent visceral fat stores.'
+},
+{
+id: 'cycling',
+title: 'Spin & Cycling Studio',
+tagline: 'Immersive visual high-speed trails',
+img: 'https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=600&auto=format&fit=crop',
+time: '06:00 AM / 06:00 PM',
+benefits: ['Unbelievable leg power conditioning', 'Low joint impact mechanics', 'Rhythmic cardio output tuning', 'Neon spin studio setup'],
+desc: 'Pedal through simulated mountain trails in our neon-lit spin theatre backed by custom high tempo sound tracks and precision tracking cycles.'
+},
+{
+id: 'spa',
+title: 'Luxury Spa & Massage',
+tagline: 'Uncompromising recovery & self-care',
+img: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=600&auto=format&fit=crop',
+time: '10:00 AM - 08:00 PM',
+benefits: ['Lactic acid flush assistance', 'Muscle tension nodes recovery', 'Deeper mental stress detox', 'Restorative sleep quality'],
+desc: 'Soothe worked muscles and release residual training stress in our pristine deep steam and muscle therapy facilities configured for rapid muscle restoration.'
+}
+];
+
+// Testimonials data
+const REVIEWS = [
+{
+name: 'Prathamesh Kulkarni',
+status: 'Verified Belagavi Member',
+text: 'Jairaj Gym completely transformed how I think about premium training. The energy here is absolutely legendary, and the equipment standard is outstanding. Down 14kg in 5 months!',
+rating: 5,
+tag: 'Fat Loss Success',
+avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop'
+},
+{
+name: 'Sneha Hegde',
+status: 'Verified Belagavi Member',
+text: 'The best coaching setup across Belagavi. The floor spaces are maintained with premium hygiene benchmarks and the trainers continuously check posture form.',
+rating: 5,
+tag: 'Athletic Conditioning',
+avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop'
+},
+{
+name: 'Rahul Joshi',
+status: 'Verified Belagavi Member',
+text: 'Truly outstanding. Relaxing inside the deep spa recovery steam baths after intense heavy squat routines is absolute luxury. Worth every rupee!',
+rating: 5,
+tag: 'Muscle Hypertrophy',
+avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop'
+}
+];
+
+let activeBMIGender = 'male';
+let currentReviewIndex = 0;
+
+// Initialize systems upon window mount
+window.onload = function() {
+// Hide preloader smoothly
+const preloader = document.getElementById('preloader');
+preloader.classList.add('opacity-0');
+setTimeout(() => {
+preloader.style.display = 'none';
+}, 700);
+
+// Setup Lucide icons
+lucide.createIcons();
+
+// Populate services cards
+renderServices();
+
+// Initial BMI setup calculation
+updateBMI();
+
+// Populate reviews carousel
+renderReviewSlide();
+
+// Start review auto slider
+setInterval(() => {
+currentReviewIndex = (currentReviewIndex + 1) % REVIEWS.length;
+renderReviewSlide();
+}, 6000);
+
+// Bind Comparison slider mouse/touch operations
+setupBeforeAfterSlider();
+
+// Add scroll listener for Navbar highlights
+window.addEventListener('scroll', handleNavbarScroll);
+}
+
+// Render Service list grid
+function renderServices() {
+const grid = document.getElementById('services-grid');
+grid.innerHTML = '';
+SERVICES.forEach(service => {
+const card = document.createElement('div');
+card.className = "group relative bg-neutral-900/40 rounded-3xl overflow-hidden border border-neutral-800 hover:border-brand-lime/30 transition-all duration-300 cursor-pointer flex flex-col justify-between hover:shadow-[0_15px_30px_rgba(0,0,0,0.5)]";
+card.onclick = () => openServiceDetail(service.id);
+
+card.innerHTML = `
+<div>
+<div class="relative h-56 overflow-hidden">
+<img src="${service.img}" alt="${service.title}" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 brightness-90 group-hover:brightness-100">
+<div class="absolute inset-0 bg-gradient-to-t from-neutral-900/90 to-transparent"></div>
+
+<div class="absolute top-4 right-4 flex items-center gap-1.5 px-3 py-1 bg-black/70 backdrop-blur-md rounded-full border border-neutral-800 text-[9px] font-black tracking-widest text-brand-lime uppercase">
+<i data-lucide="clock" class="w-3 h-3"></i>
+<span>${service.time}</span>
+</div>
+</div>
+
+<div class="p-6">
+<h3 class="text-lg font-black uppercase tracking-wider text-white group-hover:text-brand-lime transition-colors font-syne">
+${service.title}
+</h3>
+<p class="text-[9px] font-bold text-neutral-400 uppercase tracking-widest mb-3 italic">
+${service.tagline}
+</p>
+<p class="text-neutral-400 text-xs line-clamp-2 leading-relaxed mb-4">
+${service.desc}
+</p>
+</div>
+</div>
+
+<div class="p-6 pt-0 flex justify-between items-center">
+<span class="text-[9px] font-black uppercase tracking-widest text-neutral-500 group-hover:text-brand-lime transition-colors">
+Click to Open Core Details
+</span>
+<div class="w-8 h-8 rounded-full bg-neutral-950 flex items-center justify-center text-neutral-400 group-hover:bg-brand-lime group-hover:text-black transition-all">
+<i data-lucide="plus" class="w-4 h-4"></i>
+</div>
+</div>
+`;
+grid.appendChild(card);
+});
+lucide.createIcons();
+}
+
+// Setup individual detail modal contents
+function openServiceDetail(serviceId) {
+const service = SERVICES.find(s => s.id === serviceId);
+if (!service) return;
+
+document.getElementById('modalServiceImg').src = service.img;
+document.getElementById('modalServiceTitle').textContent = service.title;
+document.getElementById('modalServiceTagline').textContent = service.tagline;
+document.getElementById('modalServiceDesc').textContent = service.desc;
+document.getElementById('modalServiceTime').textContent = service.time;
+
+const benefitsBox = document.getElementById('modalServiceBenefits');
+benefitsBox.innerHTML = '';
+service.benefits.forEach(benefit => {
+const row = document.createElement('div');
+row.className = "flex items-center gap-2.5 text-xs text-neutral-300";
+row.innerHTML = `<i data-lucide="check" class="w-4 h-4 text-brand-lime shrink-0"></i><span>${benefit}</span>`;
+benefitsBox.appendChild(row);
+});
+
+const enrollCTA = document.getElementById('modalServiceEnrollCTA');
+enrollCTA.setAttribute('onclick', `dispatchProgramEnroll('${service.title}')`);
+
+openModal('serviceDetailModal');
+lucide.createIcons();
+}
+
+// Slider layout comparison drag actions
+function setupBeforeAfterSlider() {
+const slider = document.getElementById('beforeAfterSlider');
+const clip = document.getElementById('afterClippingContainer');
+const bar = document.getElementById('dividerBar');
+
+function handleMove(clientX) {
+const rect = slider.getBoundingClientRect();
+const x = clientX - rect.left;
+let pct = (x / rect.width) * 100;
+if (pct < 0) pct = 0;
+if (pct > 100) pct = 100;
+
+clip.style.width = pct + '%';
+bar.style.left = pct + '%';
+}
+
+// Mouse actions
+slider.addEventListener('mousemove', function(e) {
+if (e.buttons === 1 || e.buttons === 0) {
+handleMove(e.clientX);
+}
+});
+
+// Touch support
+slider.addEventListener('touchmove', function(e) {
+if (e.touches && e.touches[0]) {
+handleMove(e.touches[0].clientX);
+}
+});
+}
+
+// Dynamic Real-time BMI Calculations
+function setBMIGender(gender) {
+activeBMIGender = gender;
+const maleBtn = document.getElementById('bmiGenderMale');
+const femaleBtn = document.getElementById('bmiGenderFemale');
+
+if (gender === 'male') {
+maleBtn.className = "py-3.5 rounded-xl border border-brand-lime bg-brand-lime text-black font-black uppercase tracking-wider text-xs flex items-center justify-center gap-2 transition-all";
+femaleBtn.className = "py-3.5 rounded-xl border border-neutral-850 bg-neutral-950/40 text-neutral-300 font-bold uppercase tracking-wider text-xs flex items-center justify-center gap-2 transition-all hover:border-neutral-700";
+} else {
+femaleBtn.className = "py-3.5 rounded-xl border border-brand-lime bg-brand-lime text-black font-black uppercase tracking-wider text-xs flex items-center justify-center gap-2 transition-all";
+maleBtn.className = "py-3.5 rounded-xl border border-neutral-850 bg-neutral-950/40 text-neutral-300 font-bold uppercase tracking-wider text-xs flex items-center justify-center gap-2 transition-all hover:border-neutral-700";
+}
+updateBMI();
+}
+
+function updateBMI() {
+const height = parseInt(document.getElementById('bmiHeight').value);
+const weight = parseInt(document.getElementById('bmiWeight').value);
+const age = parseInt(document.getElementById('bmiAge').value);
+
+document.getElementById('heightValue').textContent = height;
+document.getElementById('weightValue').textContent = weight;
+document.getElementById('ageValue').textContent = age;
+
+const heightInMeters = height / 100;
+const score = (weight / (heightInMeters * heightInMeters)).toFixed(1);
+
+document.getElementById('bmiScore').textContent = score;
+
+let category = '';
+let advice = '';
+let needleAngle = -90; // Left angle
+
+if (score < 18.5) {
+category = 'Underweight';
+advice = 'Focus on complex structural carbohydrates, solid lean protein surplus, and systematic heavy compound lifting schemes at Jairaj HQ.';
+needleAngle = -65;
+} else if (score >= 18.5 && score < 24.9) {
+category = 'Normal';
+advice = 'Exceptional balance! Maintain your physical momentum with dynamic hypertrophy load cycles and clean recovery procedures.';
+needleAngle = 0; // Centered
+} else if (score >= 25 && score < 29.9) {
+category = 'Overweight';
+advice = 'Integrate cardiorespiratory HIIT formats twice a week, keep standard sets high, and maintain moderate caloric reduction targets.';
+needleAngle = 45;
+} else {
+category = 'Obese';
+advice = 'Prioritize cardio aerobic workouts, safe skeletal weight mechanics, and consult our trainers to establish consistent fat loss structures.';
+needleAngle = 90; // Far Right
+}
+
+document.getElementById('bmiCategory').textContent = category;
+document.getElementById('bmiAdvice').textContent = advice;
+document.getElementById('bmiNeedle').style.transform = `rotate(${needleAngle}deg)`;
+}
+
+// Testimonials dynamic transitions
+function renderReviewSlide() {
+const slide = REVIEWS[currentReviewIndex];
+const container = document.getElementById('reviewSlideContainer');
+if (!container) return;
+
+// Rating Stars markup generator
+let stars = '';
+for (let i = 0; i < slide.rating; i++) {
+stars += `<i data-lucide="star" class="w-5 h-5 fill-brand-lime text-brand-lime"></i>`;
+}
+
+container.innerHTML = `
+<div class="flex gap-1 mb-6">
+${stars}
+</div>
+
+<p class="text-neutral-200 text-sm sm:text-lg font-medium tracking-wide mb-8 leading-relaxed italic max-w-2xl">
+"${slide.text}"
+</p>
+
+<div class="flex items-center gap-4">
+<img src="${slide.avatar}" alt="${slide.name}" class="w-14 h-14 rounded-full object-cover border-2 border-brand-lime shadow-xl">
+<div class="text-left">
+<h4 class="text-xs font-black uppercase text-white tracking-wider font-syne">${slide.name}</h4>
+<p class="text-[9px] text-neutral-400 font-bold uppercase tracking-widest mt-0.5">${slide.status}</p>
+<span class="inline-block mt-1.5 text-[9px] font-black bg-brand-lime/10 text-brand-lime px-2.5 py-0.5 rounded-full uppercase tracking-widest">
+${slide.tag}
+</span>
+</div>
+</div>
+`;
+
+// Render Dots index indicators
+const dotsContainer = document.getElementById('reviewDots');
+dotsContainer.innerHTML = '';
+REVIEWS.forEach((_, idx) => {
+const dot = document.createElement('button');
+dot.className = `w-2.5 h-2.5 rounded-full transition-all ${currentReviewIndex === idx ? 'bg-brand-lime w-6' : 'bg-neutral-800 hover:bg-neutral-700'}`;
+dot.setAttribute('onclick', `setReviewIndex(${idx})`);
+dotsContainer.appendChild(dot);
+});
+
+lucide.createIcons();
+}
+
+function setReviewIndex(index) {
+currentReviewIndex = index;
+renderReviewSlide();
+}
+
+// Form dispatches formatting and triggers
+function triggerWhatsApp(message) {
+const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
+window.open(url, '_blank');
+}
+
+function dispatchPricingSelect(tierName) {
+const message = `🔥 *Jairaj Fitness - Membership Choice Selection* 🔥\n\nI want to sign up for: *${tierName}*.\nPlease guide me with enrollment parameters and fee payments!`;
+triggerWhatsApp(message);
+}
+
+function dispatchProgramEnroll(programTitle) {
+const message = `💪 *Jairaj Fitness Gym - Program Inquiry* 💪\n\nI want to enroll in: *${programTitle}*.\nPlease contact me with training slots and coach schedules!`;
+triggerWhatsApp(message);
+}
+
+function dispatchBMIConsult() {
+const height = document.getElementById('bmiHeight').value;
+const weight = document.getElementById('bmiWeight').value;
+const age = document.getElementById('bmiAge').value;
+const score = document.getElementById('bmiScore').textContent;
+const category = document.getElementById('bmiCategory').textContent;
+
+const message = `🎯 *Jairaj Fitness Gym - BMI Biometric Consult* 🎯\n\n📊 *My Readings:*\n• Biological Profile: ${activeBMIGender.toUpperCase()}\n• Height: ${height} CM\n• Weight: ${weight} KG\n• Calculated BMI: ${score} (${category})\n\nPlease share the ideal fitness program matching this profile!`;
+triggerWhatsApp(message);
+}
+
+function handleJoinSubmit(e) {
+e.preventDefault();
+const name = document.getElementById('joinName').value;
+const phone = document.getElementById('joinPhone').value;
+const plan = document.getElementById('joinPlan').value;
+const goal = document.getElementById('joinGoal').value;
+
+const message = `🔥 *Jairaj Fitness Gym - Registration Request* 🔥\n\n👤 *Member Name:* ${name}\n📞 *WhatsApp phone:* ${phone}\n💪 *Chosen Tier:* ${plan}\n🎯 *Fitness Goal:* ${goal}\n\nLet's get my program started!`;
+triggerWhatsApp(message);
+closeModal('joinModal');
+}
+
+function handleTrialSubmit(e) {
+e.preventDefault();
+const name = document.getElementById('trialName').value;
+const phone = document.getElementById('trialPhone').value;
+const date = document.getElementById('trialDate').value;
+const slot = document.getElementById('trialSlot').value;
+
+const message = `⚡ *Jairaj Fitness Gym - Free Entry Request* ⚡\n\n👤 *Visitor Name:* ${name}\n📞 *WhatsApp phone:* ${phone}\n📅 *Target Date:* ${date}\n🕒 *Target Slot:* ${slot}\n\nPlease register my free access slot!`;
+triggerWhatsApp(message);
+closeModal('trialModal');
+}
+
+function handleContactSubmit(e) {
+e.preventDefault();
+const name = document.getElementById('contactName').value;
+const phone = document.getElementById('contactPhone').value;
+const inquiry = document.getElementById('contactMessage').value;
+
+const message = `✉️ *Jairaj Fitness Gym - Contact Query Dispatch* ✉️\n\n👤 *Full Name:* ${name}\n📞 *Phone:* ${phone}\n💬 *Inquiry:* ${inquiry}`;
+triggerWhatsApp(message);
+document.getElementById('contactName').value = '';
+document.getElementById('contactPhone').value = '';
+document.getElementById('contactMessage').value = '';
+}
+
+function handleWidgetSubmit(e) {
+e.preventDefault();
+const text = document.getElementById('widgetInquiryText').value;
+if (!text.trim()) return;
+
+const message = `💬 *Jairaj Gym - Support Widget Inquiry* 💬\n\n${text}`;
+triggerWhatsApp(message);
+document.getElementById('widgetInquiryText').value = '';
+toggleWhatsAppWidget();
+}
+
+// Global Dialog Modal togglers
+function openModal(id) {
+document.getElementById(id).classList.remove('hidden');
+}
+
+function closeModal(id) {
+document.getElementById(id).classList.add('hidden');
+}
+
+function toggleMobileMenu() {
+const menu = document.getElementById('mobileMenu');
+menu.classList.toggle('hidden');
+}
+
+function toggleWhatsAppWidget() {
+const box = document.getElementById('whatsappHelpBox');
+box.classList.toggle('hidden');
+}
+
+function openLightbox(imgUrl) {
+const modal = document.getElementById('lightboxModal');
+const img = document.getElementById('lightboxImg');
+img.src = imgUrl;
+modal.classList.remove('hidden');
+}
+
+function handleNavbarScroll() {
+const header = document.getElementById('navbar');
+if (window.scrollY > 80) {
+header.classList.add('bg-neutral-950/90', 'backdrop-blur-xl', 'border-b', 'border-neutral-800', 'shadow-2xl', 'py-3');
+header.classList.remove('py-5');
+} else {
+header.classList.remove('bg-neutral-950/90', 'backdrop-blur-xl', 'border-b', 'border-neutral-800', 'shadow-2xl', 'py-3');
+header.classList.add('py-5');
+}
+}
+</script>
+
+</body>
+</html>
